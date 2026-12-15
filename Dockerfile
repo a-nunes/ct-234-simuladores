@@ -6,7 +6,7 @@
 # ---------- build ----------
 # Roda na arquitetura do host de build: o resultado (HTML/JS/CSS) é independente
 # de arquitetura, então "--platform linux/arm64" não precisa de emulação.
-FROM --platform=$BUILDPLATFORM node:24.22.3-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 AS build
+FROM --platform=$BUILDPLATFORM node:26.14.0-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS build
 WORKDIR /app
 
 COPY package.json package-lock.json .npmrc ./
